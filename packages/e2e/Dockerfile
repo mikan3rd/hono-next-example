@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.4 AS base
+FROM oven/bun:1.4.5 AS base
 
 FROM mcr.microsoft.com/playwright:v1.65.0-noble
 WORKDIR /app
