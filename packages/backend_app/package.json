@@ -23,8 +23,8 @@
     "drizzle-kit": "0.31.11",
     "drizzle-orm": "0.45.4",
     "drizzle-zod": "0.8.3",
-    "es-toolkit": "1.53.0",
-    "hono": "4.13.16",
+    "es-toolkit": "1.53.2",
+    "hono": "4.13.23",
     "postgres": "3.4.9"
   },
   "devDependencies": {
