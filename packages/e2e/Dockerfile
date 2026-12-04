@@ -1,6 +1,6 @@
 FROM oven/bun:1.4.5 AS base
 
-FROM mcr.microsoft.com/playwright:v1.65.0-noble
+FROM mcr.microsoft.com/playwright:v1.65.2-noble
 WORKDIR /app
 
 COPY --from=base /usr/local/bin/bun /usr/local/bin/bun
