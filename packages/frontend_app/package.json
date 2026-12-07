@@ -59,14 +59,14 @@
     "@storybook/addon-vitest": "10.6.9",
     "@storybook/nextjs-vite": "10.6.9",
     "typescript": "7.0.2",
-    "@vitest/browser": "5.0.5",
-    "@vitest/browser-playwright": "5.0.5",
-    "@vitest/coverage-v8": "5.0.5",
+    "@vitest/browser": "5.1.1",
+    "@vitest/browser-playwright": "5.1.1",
+    "@vitest/coverage-v8": "5.1.1",
     "msw": "2.15.0",
     "msw-storybook-addon": "3.0.3",
     "playwright": "1.65.2",
     "storybook": "10.6.9",
-    "vitest": "5.0.5"
+    "vitest": "5.1.1"
   },
   "msw": {
     "workerDirectory": [
