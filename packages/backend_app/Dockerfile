@@ -14,7 +14,8 @@ COPY packages/e2e/package.json /app/packages/e2e/
 RUN bun install --frozen-lockfile --production --filter backend_app
 
 # copy production dependencies and source code into final image
-FROM base AS release
+FROM oven/bun:1.4.2-distroless AS release
+WORKDIR /app
 ENV NODE_ENV="production"
 ENV BACKEND_APP_PORT="4300"
 COPY --from=install /app/node_modules node_modules
@@ -23,9 +24,9 @@ COPY packages/backend_app /app/packages/backend_app
 
 # run the app
 WORKDIR /app/packages/backend_app
-USER bun
+USER nonroot
 EXPOSE ${BACKEND_APP_PORT}/tcp
-CMD [ "bun", "run", "src/server.ts" ]
+CMD [ "run", "src/server.ts" ]
 
 
 FROM base AS dev
