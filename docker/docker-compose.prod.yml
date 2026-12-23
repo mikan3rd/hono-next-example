@@ -32,7 +32,7 @@ services:
       DATABASE_HOST: db
       SUPABASE_URL: http://kong:8000
       SUPABASE_KEY: ${SERVICE_ROLE_KEY}
-    command: bun db:push
+    command: [ "run", "--bun", "/app/node_modules/drizzle-kit/bin.cjs", "push", "--force" ]
     depends_on:
       db:
         condition: service_healthy
