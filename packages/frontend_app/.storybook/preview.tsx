@@ -77,7 +77,7 @@ const preview: Preview = {
       const worker = setupWorker(...getBackendAppOpenAPIMock());
 
       await worker.start({
-        onUnhandledRequest: "bypass",
+        onUnhandledFrame: "bypass",
         quiet: true,
       });
 
