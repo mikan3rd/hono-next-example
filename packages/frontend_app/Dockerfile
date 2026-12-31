@@ -24,7 +24,7 @@ WORKDIR /app/packages/frontend_app
 RUN bun run gen:client
 RUN bun next:build
 
-FROM oven/bun:1.4.2-distroless AS runner
+FROM oven/bun:1.4.5-distroless AS runner
 WORKDIR /app
 ARG NEXT_PUBLIC_BACKEND_APP_URL
 ARG NEXT_PUBLIC_SUPABASE_URL

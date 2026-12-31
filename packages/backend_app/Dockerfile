@@ -14,7 +14,7 @@ COPY packages/e2e/package.json /app/packages/e2e/
 RUN bun install --frozen-lockfile --production --filter backend_app
 
 # copy production dependencies and source code into final image
-FROM oven/bun:1.4.2-distroless AS release
+FROM oven/bun:1.4.5-distroless AS release
 WORKDIR /app
 ENV NODE_ENV="production"
 ENV BACKEND_APP_PORT="4300"
