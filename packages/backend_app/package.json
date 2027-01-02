@@ -16,16 +16,16 @@
     "check:all": "bun install && bun run gen:openapi && bun run lint:fix && bun run typecheck && bun run test:local"
   },
   "dependencies": {
-    "@hono/swagger-ui": "0.6.2",
-    "@hono/zod-openapi": "1.6.3",
+    "@hono/swagger-ui": "0.6.5",
+    "@hono/zod-openapi": "1.6.5",
     "@supabase/supabase-js": "2.119.2",
     "@t3-oss/env-core": "0.13.11",
     "drizzle-kit": "0.31.11",
     "drizzle-orm": "0.45.4",
     "drizzle-zod": "0.8.3",
     "es-toolkit": "1.53.2",
-    "hono": "4.13.23",
-    "postgres": "3.4.9"
+    "hono": "4.13.28",
+    "postgres": "3.4.11"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.0",
