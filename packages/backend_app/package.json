@@ -18,12 +18,12 @@
   "dependencies": {
     "@hono/swagger-ui": "0.6.5",
     "@hono/zod-openapi": "1.6.5",
-    "@supabase/supabase-js": "2.119.2",
+    "@supabase/supabase-js": "2.120.1",
     "@t3-oss/env-core": "0.13.11",
     "drizzle-kit": "0.31.11",
     "drizzle-orm": "0.45.4",
     "drizzle-zod": "0.8.3",
-    "es-toolkit": "1.53.2",
+    "es-toolkit": "1.54.0",
     "hono": "4.13.28",
     "postgres": "3.4.11"
   },
@@ -32,6 +32,6 @@
     "@faker-js/faker": "10.6.0",
     "@types/bun": "1.4.5",
     "@types/node": "24.19.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
