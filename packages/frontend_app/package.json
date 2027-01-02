@@ -64,7 +64,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "msw": "3.0.13",
     "msw-storybook-addon": "3.0.4",
-    "playwright": "1.65.2",
+    "playwright": "1.66.1",
     "storybook": "10.6.11",
     "vitest": "5.1.2"
   },
